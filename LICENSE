@@ -1,0 +1,33 @@
+TTracker
+Copyright (c) 2026 Paancaakes. All rights reserved.
+
+TTracker is proprietary software. It is not open source.
+
+You may download TTracker from the official download page
+(https://github.com/Paancaakes/TTracker) and use it for free for your own personal,
+non-commercial use.
+
+Without prior written permission from the copyright holder, you may not:
+  - copy, republish, redistribute, mirror, sell, rent or sublicense TTracker or any part of it;
+  - modify it, or create or distribute derivative works or forks based on it;
+  - use it, or any part of it, in a commercial product or service, or to make money in any way;
+  - remove or change this notice or any other copyright notice.
+
+To share TTracker, send people the official release link instead of copies of the files.
+
+All rights not expressly granted here are reserved by the copyright holder. The copyright holder
+may change these terms for future versions at any time.
+
+Third-party parts keep their own licenses and are not covered by the terms above:
+  - Map art from tarkov.dev (the-hideout/tarkov-dev-svg-maps), licensed CC BY-NC-SA 4.0;
+  - Map, quest and price data from tarkov.dev;
+  - Leaflet (BSD-2-Clause), leaflet-rotate (GPL-3.0), qrcode-generator (MIT), Node.js (MIT).
+
+Escape from Tarkov and all related names, images and game data are the property of Battlestate
+Games. TTracker is an unofficial fan project and is not affiliated with or endorsed by Battlestate
+Games.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
