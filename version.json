@@ -1,18 +1,18 @@
 {
-  "version": "2026.11.29.7",
+  "version": "2026.11.29.8",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Inventory scanner (beta): reads each item's printed name to check the match - fixes look-alikes like GPhone vs Scourge's phone",
+    "Scanner: the corner number is checked too (a stack must be a stackable item, \"6/9\" must be an item with 9 uses)",
+    "Scanner: empty slots and quick slots are no longer counted",
     "Automatic squad: group up in Tarkov and everyone in the group with TTracker shares positions - no code needed",
     "The squad window shows your Tarkov group members' level and Scav cooldown",
     "The raid timer now stops the moment the game says the match is over",
     "Fixed: changing squads left your old marker behind for friends for a few minutes",
     "Fixed: a ping could show up twice",
     "Squad: see whether each friend is in your raid or got split into a different one (with a warning)",
-    "Extracts that need power or a lever show ⚡ - hover for what to do (Customs ZB-1013, Interchange Saferoom, Reserve D-2 & Bunker door)",
-    "Raid timer in the top bar, from the game log",
-    "Armored trains on Lighthouse and Reserve count down: arriving, here, gone",
-    "Squad pings: click ⚑ ⚠ 💰 on the map (or Alt+click) - your squad sees them",
-    "Your own pins: right-click the map to leave a note"
+    "Extracts that need power or a lever show \u26a1 - hover for what to do (Customs ZB-1013, Interchange Saferoom, Reserve D-2 & Bunker door)",
+    "Raid timer in the top bar, from the game log"
   ]
 }

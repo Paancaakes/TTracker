@@ -1,24 +1,108 @@
 # TTracker
 
-An Escape from Tarkov companion that runs on your own PC:
-- interactive maps with your live position
-- squad positions, over the internet with no port forwarding
-- automatic quest tracking from the game logs
-- MapGenie-style map layers
-- an inventory value scanner that pops up in the corner of the map
+An Escape from Tarkov companion that runs on your own PC: interactive maps with your live position, squad positions,
+automatic quest tracking, MapGenie-style map layers, and an inventory value scanner. Nothing to install and nothing to set up.
 
-## Download
-**[Download TTracker (Windows)](https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip)**
+TTracker only reads screenshot files and the game's own log files. It never touches the game: no injection, no memory reading.
 
-1. Unzip it anywhere and double-click **Start TTracker.bat**.
-2. If Windows warns that the app isn't signed, click *More info > Run anyway*. If Chrome calls the download "uncommon", click *Keep*.
-3. The map opens in your browser. Click **? Help** for a quick tour, and **👥 Squad** to join friends with a squad code.
+## Quick start (for friends)
+1. Unzip the folder anywhere (for example `C:\TTracker`) and double-click **Start TTracker.bat**.
+   Windows may warn that the app isn't signed: click *More info > Run anyway*. If Windows asks about network access, click *Allow*
+   (only needed for the phone view).
+2. The map opens in your browser at http://localhost:3000, and a TTracker icon appears by the clock.
+   Click **? Help** in the top bar for a quick tour.
+3. In Tarkov make sure the **Screenshot** action has a key bound (Settings > Controls). The key TTracker found is shown
+   in the top bar. Press it in a raid and your arrow jumps to where you are.
 
-TTracker only reads screenshot file names and the game's own log files. It never touches the game: no injection, no
-memory reading.
+Closing the browser tab does not stop TTracker. To stop it, right-click the tray icon and choose **Quit TTracker**.
+Starting a newer TTracker automatically replaces an older one that's still running.
 
-## License
-Free for personal use. TTracker is not open source: don't republish, modify or sell it. Share the download link above
-instead. See [LICENSE](LICENSE).
+## What it does
+- **Live position.** Tarkov writes your position and facing into every screenshot's file name. TTracker reads the name,
+  moves your arrow and switches map automatically (from the game log). Only the newest 10 screenshots are kept, so they
+  never pile up.
+- **Floors.** *Auto floor* follows your height, or pick a floor with the on-map buttons (PageUp/PageDown).
+- **Map layers.** Extracts, transits, spawns (PMC/Scav/boss), valuable loose loot (set a minimum ₽), containers,
+  locked doors with the key they need, hazards and more. Every kind has its own symbol (the sidebar list doubles as
+  the legend); markers on other floors are faded.
+- **Quests.** With *Auto from game*, quests you accept are ticked and their objectives show on the map as red **!** markers;
+  finished quests drop off. The game only writes this between raids. Tick or untick anything yourself; collapse long
+  descriptions with the arrow.
+- **Squad.** Click **Squad**, set your name and share the code. Everyone with the same code sees each other's arrows,
+  over the internet with no port forwarding. Positions update when each player takes a screenshot. In a raid, the
+  squad list says whether each friend is **in your raid** or in a different one (if the group got split while matching).
+  **Automatic squad:** just group up in Tarkov. When your group starts searching for a match, everyone in it who runs
+  TTracker shares positions automatically - no code needed (it's keyed to the game's own group id, so only your group
+  can join). The squad window also shows your Tarkov group members' level and Scav cooldown. Can be switched off there.
+- **Raid timer.** Counts down the time left in the top bar from the moment the raid starts (read from the game log;
+  hover it for the server you're on). On Lighthouse and Reserve the Armored Train label shows when it arrives, when
+  it's there and when it has left (approximate timings from the wiki). Your arrow also jumps to your spawn by itself.
+- **Pings and pins.** ⚑ ⚠ 💰 on the map, then click: your squad sees the ping for 30 s (Alt+click = quick ping).
+  Right-click the map for a personal pin with a note.
+- **Updates.** TTracker tells you when a new version is out, with a download button.
+- **Phone / second screen.** Click **Phone** and scan the QR code (same Wi-Fi).
+- **Inventory value.** Open your stash or a container (in the menu or in a raid) and press your screenshot key. The value
+  pops up in the corner of the map, so you don't have to tab out.
+  - ⤢ opens the full view, where every item is framed with its price (gold = most ₽ per slot). Click an item to correct it.
+  - Stack sizes are read from the item's corner number. "20/400" uses and "10/10" mag rounds are not counted as stacks.
+  - **Beta:** the item's printed name is read too, to check the picture match and fix look-alikes. The corner number is
+    checked as well (a stack must be a stackable item; "6/9" must be an item with 9 uses). Empty slots and quick slots are skipped.
+  - `≈` marks a weapon estimate: the base gun price, without attachments.
+  - A small `→ Therapist` appears when a trader pays more than the flea market.
+  - 📍 on a key shows its lock on the map.
+  - **+ Stash history** tracks your stash value over time. Screenshots taken within 15 minutes of each other count as one
+    stash, so stashes you have to scroll through still add up.
+  - Closed containers aren't seen inside: open them first.
 
-Unofficial fan project, not affiliated with Battlestate Games. Map art and data: [tarkov.dev](https://tarkov.dev).
+## Sharing it
+Easiest: **👥 Squad > 🔗 Copy invite** copies a message with the download link and your squad code - paste it to a friend.
+Or right-click the tray icon and choose **Share with a friend** (also in ⚙ settings). That makes a clean `TTracker-share.zip` on
+your Desktop from the current version. Your squad name and code, settings, quest ticks, stash history and logs are never in
+it: they live in your Windows user folder (`%APPDATA%\TTracker`), not in the app folder.
+
+## Privacy and safety
+- Squad positions go through a free public relay (HiveMQ, with EMQX as backup), encrypted with your squad code
+  (AES-256-GCM). The relay only ever sees random bytes. Anyone with your code can see your position, so share it only
+  with your squad.
+- TTracker answers only on your PC and your home network (for the phone view). Other devices on your Wi-Fi can view
+  the map but can't see your squad code, change your settings or quit TTracker. Websites you visit can't control it.
+- Map, quest and price data come from tarkov.dev's public data and are cached in `cache/`.
+
+## Troubleshooting
+- **Arrow doesn't move.** Check the top bar: it shows your screenshot key, or a warning if none is bound.
+- **Something looks old after an update.** Quit TTracker from the tray, start it again, and press Ctrl+F5 in the browser.
+- **Squad stays "connecting".** Check that you're online. Right-click the tray icon > **Show log file** and send the last few lines.
+- **Arrow is a bit off.** Take a screenshot, click **Fix position**, then click where you really are. 2-3 points far apart
+  also fix scale and rotation. Fixes are saved in `calibration.json`, which is shared with the folder.
+- `TTracker (debug).bat` runs it with a visible console for troubleshooting.
+
+## Settings
+Everything is detected automatically:
+- the Documents folder, by asking Windows, so OneDrive and other drives work
+- the game's Logs folder, from the launcher settings or by searching every drive
+- your screenshot key, from the game log
+- `config.json` is only for overrides: `port`, `screenshotsDir`, `logsDir`, `keepScreenshots` (0 = keep all) and
+  `gameMode` (`regular` or `pve`)
+
+## For developers
+- `TTracker.exe` is a Node.js 22 single-executable build of `server.js`. The other files stay next to it and are read from
+  disk, so changes to `public/`, `data-bundle.js`, `squad.js` and `sharezip.js` need no rebuild. After changing `server.js`,
+  bump `VERSION` in it and rebuild with `bash tools/build-exe.sh`, or just run `node server.js`.
+- Position: `date[time]_x, y, z_qx, qy, qz, qw_speed (n).png`; yaw comes from the quaternion. The map's Leaflet CRS uses
+  tarkov.dev's `maps.json` (transform, coordinateRotation, bounds; latlng = [z, x]).
+- Map detection: "scene preset path:maps/..." in `Logs\log_*\*application*.log`.
+- Quests: push-notification logs, type 10 = started, 11 = failed, 12 = completed.
+- Data: `json.tarkov.dev/{regular|pve}/{tasks,maps,items,traders}` are turned into one bundle by `data-bundle.js`.
+  If tarkov.dev is down, quests fall back to `data/tasks.snapshot.json` (refresh with `node update-quests.js`).
+- Scanner (`public/scanner.js`): it finds grid cells from the separator lines, then matches each cell against tarkov.dev
+  grid images. Reference features are built once per PC and kept in the browser. Stack numbers are read with glyph
+  templates cut from real game screenshots. Item names are read with letter templates cut from tarkov.dev's item images
+  (`public/names.json`) and fuzzy-matched against the candidates, or against every item when none fit.
+
+## Credits and licenses
+Map art: tarkov.dev SVG maps (the-hideout/tarkov-dev-svg-maps, CC BY-NC-SA 4.0, non-commercial; credit the authors).
+Data: tarkov.dev. Libraries: Leaflet (BSD-2), leaflet-rotate (GPL-3), qrcode-generator (MIT), Node.js (MIT).
+TTracker is a fan project and is not affiliated with Battlestate Games.
+
+**License:** free for personal use; not open source. Don't republish, modify or sell it - share the official download link
+instead (https://github.com/Paancaakes/TTracker). See `LICENSE`.
