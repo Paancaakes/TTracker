@@ -39,6 +39,7 @@ Starting a newer TTracker automatically replaces an older one that's still runni
   it's there and when it has left (approximate timings from the wiki). Your arrow also jumps to your spawn by itself.
 - **Pings and pins.** ⚑ ⚠ 💰 on the map, then click: your squad sees the ping for 30 s (Alt+click = quick ping).
   Right-click the map for a personal pin with a note.
+- **Trader restocks.** The ⟳ pill in the top bar shows the next trader restock; click it for all traders (times from tarkov.dev).
 - **Updates.** TTracker tells you when a new version is out, with a download button.
 - **Phone / second screen.** Click **Phone** and scan the QR code (same Wi-Fi).
 - **Inventory value.** Open your stash or a container (in the menu or in a raid) and press your screenshot key. The value
@@ -46,7 +47,8 @@ Starting a newer TTracker automatically replaces an older one that's still runni
   - ⤢ opens the full view, where every item is framed with its price (gold = most ₽ per slot). Click an item to correct it.
   - Stack sizes are read from the item's corner number. "20/400" uses and "10/10" mag rounds are not counted as stacks.
   - **Beta:** the item's printed name is read too, to check the picture match and fix look-alikes. The corner number is
-    checked as well (a stack must be a stackable item; "6/9" must be an item with 9 uses). Empty slots and quick slots are skipped.
+    checked as well (a stack must be a stackable item; "6/9" must be an item with 9 uses). Empty slots, quick slots and your own dog tag are skipped.
+  - Gear-screen slots (headwear, earpiece, weapons on sling, holster...) are read by their printed name.
   - `≈` marks a weapon estimate: the base gun price, without attachments.
   - A small `→ Therapist` appears when a trader pays more than the flea market.
   - 📍 on a key shows its lock on the map.
