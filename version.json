@@ -1,8 +1,10 @@
 {
-  "version": "2026.11.29.10",
+  "version": "2026.11.29.11",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Squad check: before a raid, see each squadmate's health, hydration, energy, meds and what they're carrying - with warnings for low or blacked limbs",
+    "Flea sales: today's total, the last 7 days and your latest sales in the side panel",
     "Goons: a small line in the top bar shows the latest player report of where the Goons are (via tarkov.dev) - hidden when there's no recent report",
     "Trader restocks: the \u27f3 pill in the top bar shows which trader restocks next - click it for all of them",
     "Scanner: gear-screen slots (headwear, earpiece, sling and holster weapons, armband...) are now found and priced by their name",
@@ -11,8 +13,6 @@
     "Scanner: the corner number is checked too (a stack must be a stackable item, \"6/9\" must be an item with 9 uses)",
     "Scanner: empty slots and quick slots are no longer counted",
     "Automatic squad: group up in Tarkov and everyone in the group with TTracker shares positions - no code needed",
-    "The squad window shows your Tarkov group members' level and Scav cooldown",
-    "The raid timer now stops the moment the game says the match is over",
-    "Fixed: changing squads left your old marker behind for friends for a few minutes"
+    "The squad window shows your Tarkov group members' level and Scav cooldown"
   ]
 }
