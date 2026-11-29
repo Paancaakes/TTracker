@@ -1,18 +1,18 @@
 {
-  "version": "2026.11.29.6",
+  "version": "2026.11.29.7",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Automatic squad: group up in Tarkov and everyone in the group with TTracker shares positions - no code needed",
+    "The squad window shows your Tarkov group members' level and Scav cooldown",
+    "The raid timer now stops the moment the game says the match is over",
+    "Fixed: changing squads left your old marker behind for friends for a few minutes",
+    "Fixed: a ping could show up twice",
     "Squad: see whether each friend is in your raid or got split into a different one (with a warning)",
     "Extracts that need power or a lever show ⚡ - hover for what to do (Customs ZB-1013, Interchange Saferoom, Reserve D-2 & Bunker door)",
-    "Fixed: squad mates could appear two or three times on the map",
     "Raid timer in the top bar, from the game log",
     "Armored trains on Lighthouse and Reserve count down: arriving, here, gone",
     "Squad pings: click ⚑ ⚠ 💰 on the map (or Alt+click) - your squad sees them",
-    "Your own pins: right-click the map to leave a note",
-    "Your arrow appears at your spawn without a screenshot",
-    "Extract requirements (payments, items) and boss chances when you hover",
-    "Map symbols for every marker type",
-    "Fixed: markers were sometimes drawn twice, and hidden under the map picture"
+    "Your own pins: right-click the map to leave a note"
   ]
 }
