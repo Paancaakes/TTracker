@@ -1,8 +1,9 @@
 {
-  "version": "2026.11.29.9",
+  "version": "2026.11.29.10",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Goons: a small line in the top bar shows the latest player report of where the Goons are (via tarkov.dev) - hidden when there's no recent report",
     "Trader restocks: the \u27f3 pill in the top bar shows which trader restocks next - click it for all of them",
     "Scanner: gear-screen slots (headwear, earpiece, sling and holster weapons, armband...) are now found and priced by their name",
     "Scanner: very dark items (figurines, diaries, junk boxes...) are no longer skipped; your own dog tag isn't counted",
@@ -12,7 +13,6 @@
     "Automatic squad: group up in Tarkov and everyone in the group with TTracker shares positions - no code needed",
     "The squad window shows your Tarkov group members' level and Scav cooldown",
     "The raid timer now stops the moment the game says the match is over",
-    "Fixed: changing squads left your old marker behind for friends for a few minutes",
-    "Fixed: a ping could show up twice"
+    "Fixed: changing squads left your old marker behind for friends for a few minutes"
   ]
 }

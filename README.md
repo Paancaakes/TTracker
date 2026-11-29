@@ -39,6 +39,8 @@ Starting a newer TTracker automatically replaces an older one that's still runni
   it's there and when it has left (approximate timings from the wiki). Your arrow also jumps to your spawn by itself.
 - **Pings and pins.** ⚑ ⚠ 💰 on the map, then click: your squad sees the ping for 30 s (Alt+click = quick ping).
   Right-click the map for a personal pin with a note.
+- **Goons.** "Goons: Customs · 25m ago" in the top bar is the latest player report (via tarkov.dev; highlighted when it's your map,
+  faded after 2 hours, hidden after 6 hours or when tarkov.dev can't be reached). Reports can be wrong or late.
 - **Trader restocks.** The ⟳ pill in the top bar shows the next trader restock; click it for all traders (times from tarkov.dev).
 - **Updates.** TTracker tells you when a new version is out, with a download button.
 - **Phone / second screen.** Click **Phone** and scan the QR code (same Wi-Fi).
