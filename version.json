@@ -8,8 +8,9 @@
     "Squad pings: click ⚑ ⚠ 💰 on the map (or Alt+click) - your squad sees them",
     "Your own pins: right-click the map to leave a note",
     "Your arrow appears at your spawn without a screenshot",
-    "Extract requirements (power, payment, items) and boss chances when you hover",
+    "Extract requirements (payments, items) and boss chances when you hover",
     "Map symbols for every marker type",
+    "Fixed: markers were sometimes drawn twice, and hidden under the map picture",
     "This update notice"
   ]
 }
