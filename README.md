@@ -39,9 +39,12 @@ Starting a newer TTracker automatically replaces an older one that's still runni
   it's there and when it has left (approximate timings from the wiki). Your arrow also jumps to your spawn by itself.
 - **Pings and pins.** ⚑ ⚠ 💰 on the map, then click: your squad sees the ping for 30 s (Alt+click = quick ping).
   Right-click the map for a personal pin with a note.
-- **Squad check.** Before a raid, the side panel shows each squadmate's level, health, hydration, energy and roughly what
-  they're carrying. Yellow: over 20 HP missing or under 80% hydration/energy; red: a blacked/badly hurt limb or under 40%.
+- **Squad check.** Before a raid, the side panel shows each squadmate's level, health, hydration, energy and kit value
+  (worn gear, weapons, rig, pockets). Yellow: over 20 HP missing or under 80% hydration/energy; red: a blacked/badly hurt limb or under 40%.
   It comes from the game log when they join or ready up (your own isn't logged). Shown on your PC only.
+- **Raid ends.** An ✕ marks your last known position when a raid ends (and your squad mates' in their colour). The game
+  doesn't log deaths or extracts, so it means "ended around here".
+- **Squad markers.** Pick a colour and shape for your marker in 👥 Squad; your squad sees you that way.
 - **Raid history.** "Tonight" in the side panel: raids, time in raid, time waiting, maps, who you played with and what you
   sold. 📜 Raid history adds this week by map (with your active quests on each map) and every raid by day with its length,
   queue wait, server and ping. Read from the game's logs (they don't say whether you survived); kept in your user folder.

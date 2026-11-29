@@ -1,8 +1,11 @@
 {
-  "version": "2026.11.29.12",
+  "version": "2026.11.29.13",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Raid ends: an \u2715 marks where your raid ended (your last known position), and your squad mates' in their colour",
+    "Squad markers: pick a colour and shape in \ud83d\udc65 Squad - your squad sees you that way",
+    "Squad check: kit value now counts only what's at stake (worn gear, weapons, rig, pockets) - not backpack/case contents or the secure container",
     "Raid history: tonight at a glance in the side panel, plus \ud83d\udcdc Raid history - this week by map (with your active quests there) and every raid by day",
     "Squad check: now shows level, HP, hydration, energy and carried value; yellow when someone is missing 20+ HP or under 80% hydration/energy, red when it's serious",
     "Flea sales: today's total, the last 7 days and your latest sales in the side panel",
@@ -10,9 +13,6 @@
     "Trader restocks: the \u27f3 pill in the top bar shows which trader restocks next - click it for all of them",
     "Scanner: gear-screen slots (headwear, earpiece, sling and holster weapons, armband...) are now found and priced by their name",
     "Scanner: very dark items (figurines, diaries, junk boxes...) are no longer skipped; your own dog tag isn't counted",
-    "Inventory scanner (beta): reads each item's printed name to check the match - fixes look-alikes like GPhone vs Scourge's phone",
-    "Scanner: the corner number is checked too (a stack must be a stackable item, \"6/9\" must be an item with 9 uses)",
-    "Scanner: empty slots and quick slots are no longer counted",
-    "Automatic squad: group up in Tarkov and everyone in the group with TTracker shares positions - no code needed"
+    "Inventory scanner (beta): reads each item's printed name to check the match - fixes look-alikes like GPhone vs Scourge's phone"
   ]
 }
