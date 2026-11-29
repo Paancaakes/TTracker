@@ -1,8 +1,11 @@
 {
-  "version": "2026.11.29.13",
+  "version": "2026.11.29.14",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Squad quests: see which squad mates have each quest (coloured dots, their objectives on the map in their colour)",
+    "\ud83c\udfaf Best map tonight: the map with the most open objectives across your squad",
+    "Squad check: each squad mate's scav cooldown",
     "Raid ends: an \u2715 marks where your raid ended (your last known position), and your squad mates' in their colour",
     "Squad markers: pick a colour and shape in \ud83d\udc65 Squad - your squad sees you that way",
     "Squad check: kit value now counts only what's at stake (worn gear, weapons, rig, pockets) - not backpack/case contents or the secure container",
@@ -10,9 +13,6 @@
     "Squad check: now shows level, HP, hydration, energy and carried value; yellow when someone is missing 20+ HP or under 80% hydration/energy, red when it's serious",
     "Flea sales: today's total, the last 7 days and your latest sales in the side panel",
     "Goons: a small line in the top bar shows the latest player report of where the Goons are (via tarkov.dev) - hidden when there's no recent report",
-    "Trader restocks: the \u27f3 pill in the top bar shows which trader restocks next - click it for all of them",
-    "Scanner: gear-screen slots (headwear, earpiece, sling and holster weapons, armband...) are now found and priced by their name",
-    "Scanner: very dark items (figurines, diaries, junk boxes...) are no longer skipped; your own dog tag isn't counted",
-    "Inventory scanner (beta): reads each item's printed name to check the match - fixes look-alikes like GPhone vs Scourge's phone"
+    "Trader restocks: the \u27f3 pill in the top bar shows which trader restocks next - click it for all of them"
   ]
 }

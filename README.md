@@ -40,8 +40,10 @@ Starting a newer TTracker automatically replaces an older one that's still runni
 - **Pings and pins.** ⚑ ⚠ 💰 on the map, then click: your squad sees the ping for 30 s (Alt+click = quick ping).
   Right-click the map for a personal pin with a note.
 - **Squad check.** Before a raid, the side panel shows each squadmate's level, health, hydration, energy and kit value
-  (worn gear, weapons, rig, pockets). Yellow: over 20 HP missing or under 80% hydration/energy; red: a blacked/badly hurt limb or under 40%.
+  (worn gear, weapons, rig, pockets), plus their scav cooldown. Yellow: over 20 HP missing or under 80% hydration/energy; red: a blacked/badly hurt limb or under 40%.
   It comes from the game log when they join or ready up (your own isn't logged). Shown on your PC only.
+- **Squad quests.** Squad mates' active quests show as coloured dots in the quest list (and their objectives on the map in
+  their colour); 🎯 Best map tonight picks the map with the most open objectives for everyone. Can be turned off in 👥 Squad.
 - **Raid ends.** An ✕ marks your last known position when a raid ends (and your squad mates' in their colour). The game
   doesn't log deaths or extracts, so it means "ended around here".
 - **Squad markers.** Pick a colour and shape for your marker in 👥 Squad; your squad sees you that way.
