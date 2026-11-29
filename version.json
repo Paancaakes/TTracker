@@ -1,9 +1,10 @@
 {
-  "version": "2026.11.29.11",
+  "version": "2026.11.29.12",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
-    "Squad check: before a raid, see each squadmate's health, hydration, energy, meds and what they're carrying - with warnings for low or blacked limbs",
+    "Raid history: tonight at a glance in the side panel, plus \ud83d\udcdc Raid history - this week by map (with your active quests there) and every raid by day",
+    "Squad check: now shows level, HP, hydration, energy and carried value; yellow when someone is missing 20+ HP or under 80% hydration/energy, red when it's serious",
     "Flea sales: today's total, the last 7 days and your latest sales in the side panel",
     "Goons: a small line in the top bar shows the latest player report of where the Goons are (via tarkov.dev) - hidden when there's no recent report",
     "Trader restocks: the \u27f3 pill in the top bar shows which trader restocks next - click it for all of them",
@@ -12,7 +13,6 @@
     "Inventory scanner (beta): reads each item's printed name to check the match - fixes look-alikes like GPhone vs Scourge's phone",
     "Scanner: the corner number is checked too (a stack must be a stackable item, \"6/9\" must be an item with 9 uses)",
     "Scanner: empty slots and quick slots are no longer counted",
-    "Automatic squad: group up in Tarkov and everyone in the group with TTracker shares positions - no code needed",
-    "The squad window shows your Tarkov group members' level and Scav cooldown"
+    "Automatic squad: group up in Tarkov and everyone in the group with TTracker shares positions - no code needed"
   ]
 }

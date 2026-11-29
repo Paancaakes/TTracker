@@ -39,9 +39,12 @@ Starting a newer TTracker automatically replaces an older one that's still runni
   it's there and when it has left (approximate timings from the wiki). Your arrow also jumps to your spawn by itself.
 - **Pings and pins.** ⚑ ⚠ 💰 on the map, then click: your squad sees the ping for 30 s (Alt+click = quick ping).
   Right-click the map for a personal pin with a note.
-- **Squad check.** Before a raid, the side panel shows each squadmate's level, what they're carrying (≈ value), meds,
-  hydration and energy, with warnings for low or blacked limbs. It comes from the game log when they ready up (your own
-  isn't logged). Shown on your PC only.
+- **Squad check.** Before a raid, the side panel shows each squadmate's level, health, hydration, energy and roughly what
+  they're carrying. Yellow: over 20 HP missing or under 80% hydration/energy; red: a blacked/badly hurt limb or under 40%.
+  It comes from the game log when they join or ready up (your own isn't logged). Shown on your PC only.
+- **Raid history.** "Tonight" in the side panel: raids, time in raid, time waiting, maps, who you played with and what you
+  sold. 📜 Raid history adds this week by map (with your active quests on each map) and every raid by day with its length,
+  queue wait, server and ping. Read from the game's logs (they don't say whether you survived); kept in your user folder.
 - **Flea sales.** Today's flea sales total, the last 7 days and the latest sales, read from the game log and kept in your
   user folder (never shared).
 - **Goons.** "Goons: Customs · 25m ago" in the top bar is the latest player report (via tarkov.dev; highlighted when it's your map,
