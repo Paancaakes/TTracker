@@ -1,8 +1,9 @@
 {
-  "version": "2026.11.29.14",
+  "version": "2026.11.29.15",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Fixes from a full test pass: squad data from other players is checked more strictly, more server cities are named (Houston, Montreal...)",
     "Squad quests: see which squad mates have each quest (coloured dots, their objectives on the map in their colour)",
     "\ud83c\udfaf Best map tonight: the map with the most open objectives across your squad",
     "Squad check: each squad mate's scav cooldown",
@@ -12,7 +13,6 @@
     "Raid history: tonight at a glance in the side panel, plus \ud83d\udcdc Raid history - this week by map (with your active quests there) and every raid by day",
     "Squad check: now shows level, HP, hydration, energy and carried value; yellow when someone is missing 20+ HP or under 80% hydration/energy, red when it's serious",
     "Flea sales: today's total, the last 7 days and your latest sales in the side panel",
-    "Goons: a small line in the top bar shows the latest player report of where the Goons are (via tarkov.dev) - hidden when there's no recent report",
-    "Trader restocks: the \u27f3 pill in the top bar shows which trader restocks next - click it for all of them"
+    "Goons: a small line in the top bar shows the latest player report of where the Goons are (via tarkov.dev) - hidden when there's no recent report"
   ]
 }
