@@ -47,6 +47,20 @@ Starting a newer TTracker automatically replaces an older one that's still runni
 - **Raid ends.** An ✕ marks your last known position when a raid ends (and your squad mates' in their colour). The game
   doesn't log deaths or extracts, so it means "ended around here".
 - **Squad markers.** Pick a colour and shape for your marker in 👥 Squad; your squad sees you that way.
+- **Discord pictures.** In 👥 Squad, **Log in with Discord** puts your Discord picture on your marker, in your squad's list and on
+  their HUD. Discord only gives TTracker your name and picture, and TTracker doesn't keep the login. **Remove** takes it off.
+- **HUD over the game.** Turn it on in ⚙ Settings. A small see-through block sits in a corner of your screen, on top of the game:
+  the raid timer, each squad mate with their health, hydration and energy and an arrow pointing to them with the distance
+  (like an old racing game; it updates when you and they take screenshots), and the Goons. Pick the corner, size and opacity.
+  Squad pings show on it for 30 seconds with an arrow to the spot, and so does the nearest extract for your side (PMC or Scav;
+  extracts that need an item handed over, and the Armored Train, are left out). On maps where your extracts depend on where you
+  spawned it's simply the closest one - double-tap O in game to check it's yours.
+  It also shows the nearest objective of your active quests, the Armored Train on Lighthouse and Reserve, the value of an inventory
+  screenshot for a few seconds, "✕ raid over" when a squad mate leaves your raid, and in the menu how long you've been matching
+  and who has their Scav ready. The raid timer turns yellow at 10 minutes and red at 5. Arrows either turn with you (from your
+  last screenshot) or point like the map, north up - pick in ⚙ Settings.
+  Clicks go straight through it and **Ctrl+Shift+H** hides or shows it. Tarkov has to be in **borderless** or windowed mode;
+  Windows can't draw over exclusive fullscreen. It only draws what TTracker already knows - it never touches the game.
 - **Raid history.** "Tonight" in the side panel: raids, time in raid, time waiting, maps, who you played with and what you
   sold. 📜 Raid history adds this week by map (with your active quests on each map) and every raid by day with its length,
   queue wait, server and ping. Read from the game's logs (they don't say whether you survived); kept in your user folder.
