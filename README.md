@@ -55,7 +55,8 @@ Starting a newer TTracker automatically replaces an older one that's still runni
 - **Goons.** "Goons: Customs · 25m ago" in the top bar is the latest player report (via tarkov.dev; highlighted when it's your map,
   faded after 2 hours, hidden after 6 hours or when tarkov.dev can't be reached). Reports can be wrong or late.
 - **Trader restocks.** The ⟳ pill in the top bar shows the next trader restock; click it for all traders (times from tarkov.dev).
-- **Updates.** TTracker tells you when a new version is out, with a download button.
+- **Updates.** TTracker tells you when a new version is out. Click **Update now** and it downloads, checks and installs it,
+  then restarts by itself (your settings, squad and history are kept). "Download instead" is there as a backup.
 - **Phone / second screen.** Click **Phone** and scan the QR code (same Wi-Fi).
 - **Inventory value.** Open your stash or a container (in the menu or in a raid) and press your screenshot key. The value
   pops up in the corner of the map, so you don't have to tab out.

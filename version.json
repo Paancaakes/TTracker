@@ -1,8 +1,10 @@
 {
-  "version": "2026.11.29.15",
+  "version": "2026.11.29.16",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "One-click updates: from now on, click Update now in this popup and TTracker installs the new version and restarts by itself",
+    "Raid ends: a new raid clears the old \u2715 markers from the map (raid history keeps them)",
     "Fixes from a full test pass: squad data from other players is checked more strictly, more server cities are named (Houston, Montreal...)",
     "Squad quests: see which squad mates have each quest (coloured dots, their objectives on the map in their colour)",
     "\ud83c\udfaf Best map tonight: the map with the most open objectives across your squad",
@@ -11,8 +13,7 @@
     "Squad markers: pick a colour and shape in \ud83d\udc65 Squad - your squad sees you that way",
     "Squad check: kit value now counts only what's at stake (worn gear, weapons, rig, pockets) - not backpack/case contents or the secure container",
     "Raid history: tonight at a glance in the side panel, plus \ud83d\udcdc Raid history - this week by map (with your active quests there) and every raid by day",
-    "Squad check: now shows level, HP, hydration, energy and carried value; yellow when someone is missing 20+ HP or under 80% hydration/energy, red when it's serious",
-    "Flea sales: today's total, the last 7 days and your latest sales in the side panel",
-    "Goons: a small line in the top bar shows the latest player report of where the Goons are (via tarkov.dev) - hidden when there's no recent report"
-  ]
+    "Squad check: now shows level, HP, hydration, energy and carried value; yellow when someone is missing 20+ HP or under 80% hydration/energy, red when it's serious"
+  ],
+  "sha256": "a60a3cb0b31486cdb76da49434bf029c744fc8d75c57af3e39a2342fac6b4e25"
 }
