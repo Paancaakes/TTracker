@@ -21,7 +21,7 @@ may change these terms for future versions at any time.
 Third-party parts keep their own licenses and are not covered by the terms above:
   - Map art from tarkov.dev (the-hideout/tarkov-dev-svg-maps), licensed CC BY-NC-SA 4.0;
   - Map, quest and price data from tarkov.dev;
-  - Leaflet (BSD-2-Clause), leaflet-rotate (GPL-3.0), qrcode-generator (MIT), Node.js (MIT).
+  - Leaflet (BSD-2-Clause), qrcode-generator (MIT), Node.js (MIT).
 
 Escape from Tarkov and all related names, images and game data are the property of Battlestate
 Games. TTracker is an unofficial fan project and is not affiliated with or endorsed by Battlestate

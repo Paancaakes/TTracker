@@ -160,7 +160,7 @@ Everything is detected automatically:
 
 ## Credits and licenses
 Map art: tarkov.dev SVG maps (the-hideout/tarkov-dev-svg-maps, CC BY-NC-SA 4.0, non-commercial; credit the authors).
-Data: tarkov.dev. Libraries: Leaflet (BSD-2), leaflet-rotate (GPL-3), qrcode-generator (MIT), Node.js (MIT).
+Data: tarkov.dev. Libraries: Leaflet (BSD-2), qrcode-generator (MIT), Node.js (MIT).
 TTracker is a fan project and is not affiliated with Battlestate Games.
 
 **License:** free for personal use; not open source. Don't republish, modify or sell it - share the official download link
