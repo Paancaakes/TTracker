@@ -1,10 +1,13 @@
 {
-  "version": "2026.11.30.4",
-  "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
+  "version": "2026.11.30.5",
+  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.5/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "HUD fixed: it now recognises raids the old check missed, so the raid timer, nearest extract and quest lines show up; the matching clock stops as soon as a match is found",
+    "HUD: until your first screenshot in a raid it says so instead of showing nothing, and Co-Op extracts are no longer picked as your nearest exit",
+    "Downloads now live on the GitHub Releases page (the repo stays small and fast)",
     "Tick off parts of a quest: click a quest's ! marker on the map (or tick the objective in the quest list) and the marker goes away - also from Bring, the HUD and the best-map count",
-    "Map rotation rewritten from scratch (no third-party plugin): Shift+drag or the \u27f2 \u27f3 buttons, and two fingers on a phone to turn and zoom",
+    "Map rotation rewritten from scratch (no third-party plugin): Shift+drag or the ⟲ ⟳ buttons, and two fingers on a phone to turn and zoom",
     "TTracker now has a normal Windows installer (TTracker-Setup.exe): Start menu entry, optional desktop shortcut, and an uninstaller in Settings > Apps",
     "A short welcome for first-time users, and Help is now grouped so it's easier to find things",
     "Share with a friend now copies the download link; squad invites point to the installer",
@@ -12,10 +15,10 @@
     "Double-clicking TTracker.exe now starts it quietly in the tray, like the shortcut",
     "Screenshots taken while TTracker was closed are now shrunk to small JPEGs (about 5% of the size) before going to the Recycle Bin; if there are more than 500, the oldest are deleted",
     "HUD: choose what it shows (squad, pings, nearest extract, quest objective, train, Goons; raid timer and scan value are off unless you turn them on)",
-    "HUD: drag it anywhere with Move it\u2026 in \u2699 Settings, and it follows the monitor Tarkov is on",
+    "HUD: drag it anywhere with Move it… in ⚙ Settings, and it follows the monitor Tarkov is on",
     "HUD: squad mates' health, hydration and energy update from their gear-screen screenshots during the raid"
   ],
-  "sha256": "156f4987aef35b07a24f5706f52732f2ee75fefbd884fc9d3469fee1304430f4",
-  "setup": "https://github.com/Paancaakes/TTracker/raw/main/TTracker-Setup.exe",
-  "setupSha256": "7d62c9fe135dda3d6a20eeed74f8770aed9056d46fa18d6dbecfbd7008b0b595"
+  "sha256": "fbb77791caa125ce085414d4cccede6607fde7472190c1c9134c0b4603f9a602",
+  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.5/TTracker-Setup.exe",
+  "setupSha256": "65011eef3259f32ca122a61c4c31dc3434d3256ef70960c55286ce8f44d747a9"
 }

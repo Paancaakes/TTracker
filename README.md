@@ -6,7 +6,7 @@ automatic quest tracking, map layers, an overlay for one-monitor players and an 
 TTracker only reads screenshot files and the game's own log files. It never touches the game: no injection, no memory reading.
 
 ## Install
-1. Download **[TTracker-Setup.exe](https://github.com/Paancaakes/TTracker/raw/main/TTracker-Setup.exe)** and run it.
+1. Download **[TTracker-Setup.exe](https://github.com/Paancaakes/TTracker/releases/latest/download/TTracker-Setup.exe)** and run it.
    Windows may say *Windows protected your PC* because TTracker isn't signed: click **More info > Run anyway**.
    It installs for your Windows user only (no administrator rights needed) and adds TTracker to the Start menu.
 2. TTracker opens in your browser, and a TTracker icon appears by the clock. If Windows asks about network access, **Allow**
@@ -22,7 +22,7 @@ choose **Quit TTracker**.
 
 <details><summary>Prefer no installer?</summary>
 
-Download [TTracker.zip](https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip), unzip it anywhere and double-click
+Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/download/TTracker.zip), unzip it anywhere and double-click
 **Start TTracker.bat**. Everything works the same.
 </details>
 
