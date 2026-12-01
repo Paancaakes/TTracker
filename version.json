@@ -1,8 +1,9 @@
 {
-  "version": "2026.11.30.1",
+  "version": "2026.11.30.2",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Screenshots taken while TTracker was closed are now shrunk to small JPEGs (about 5% of the size) before going to the Recycle Bin; if there are more than 500, the oldest are deleted",
     "HUD: choose what it shows (squad, pings, nearest extract, quest objective, train, Goons; raid timer and scan value are off unless you turn them on)",
     "HUD: drag it anywhere with Move it\u2026 in \u2699 Settings, and it follows the monitor Tarkov is on",
     "HUD: squad mates' health, hydration and energy update from their gear-screen screenshots during the raid",
@@ -14,5 +15,5 @@
     "HUD over the game: turn it on in \u2699 Settings. A small see-through block in a corner shows the raid timer, your squad's health with an arrow and distance to each of them, and the Goons (Tarkov in borderless or windowed mode; Ctrl+Shift+H hides it)",
     "Discord pictures: in \ud83d\udc65 Squad, Log in with Discord puts your Discord picture on your marker and in your squad's list and HUD (TTracker never keeps the login)"
   ],
-  "sha256": "9d34d01846bc59eeb956a5dcc1e5ea2be7eb9ac8eaec4ca75314c0df939d374a"
+  "sha256": "d8d6eed61223709ad5870727f7e13778587f08e0249abe7e3dd9082499935ab7"
 }

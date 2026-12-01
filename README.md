@@ -55,8 +55,9 @@ Starting a newer TTracker automatically replaces an older one that's still runni
   screenshot - TTracker can't see inside closed containers. Remove keys you sold from the list.
 - **📋 Recap.** Under *Tonight*, 📋 Recap makes a picture of the night (raids, maps, time in raid and in queue, flea sales, who
   you played with) to paste in Discord. No squad code, positions or gear are in it.
-- **Screenshots stay tidy.** TTracker keeps only its newest screenshots (3, 10 or 25 - ⚙ Settings) and, when it starts, moves
-  screenshots taken while it was closed to the Recycle Bin, where you can restore them. Screenshots from before you used
+- **Screenshots stay tidy.** TTracker keeps only its newest screenshots (3, 10 or 25 - ⚙ Settings) and, when it starts, shrinks
+  screenshots taken while it was closed (to small JPEGs, ~5% of the size) and moves them to the Recycle Bin, where you can
+  restore them; if it finds more than 500, the oldest are deleted. Screenshots from before you used
   TTracker are never touched. Tip: bind Tarkov's screenshot key to a mouse side button for a steady map without the flood.
 - **Health on the HUD.** A screenshot of your gear screen (Tab in a raid, or the character screen) also reads your health,
   hydration and energy from the line under your character, and your squad sees them on their HUD.
