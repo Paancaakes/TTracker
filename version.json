@@ -1,19 +1,18 @@
 {
-  "version": "2026.11.29.17",
+  "version": "2026.11.30.1",
   "download": "https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "HUD: choose what it shows (squad, pings, nearest extract, quest objective, train, Goons; raid timer and scan value are off unless you turn them on)",
+    "HUD: drag it anywhere with Move it\u2026 in \u2699 Settings, and it follows the monitor Tarkov is on",
+    "HUD: squad mates' health, hydration and energy update from their gear-screen screenshots during the raid",
+    "\ud83c\udf92 Bring: what your quests on this map need you to carry in (markers, cameras, items to plant, keys), for you and your squad",
+    "\ud83d\udd11 My keys: keys from your stash screenshots are remembered; Keys & locks can show only the locks you have the key for",
+    "\ud83d\udccb Recap: a picture of tonight's raids to paste in Discord",
+    "Screenshots: keep TTracker's newest 3, 10 or 25; screenshots taken while TTracker was closed go to the Recycle Bin when it starts (you can restore them)",
+    "Fix: each restart used to leave up to 10 screenshots behind for good",
     "HUD over the game: turn it on in \u2699 Settings. A small see-through block in a corner shows the raid timer, your squad's health with an arrow and distance to each of them, and the Goons (Tarkov in borderless or windowed mode; Ctrl+Shift+H hides it)",
-    "HUD: squad pings, the nearest extract for your side, your nearest quest objective and the Armored Train, each with an arrow",
-    "HUD: your inventory scan's value for a few seconds, \"raid over\" when a squad mate leaves your raid, and in the menu your matching time and who has their Scav ready",
-    "HUD: the raid timer turns yellow at 10 minutes and red at 5; arrows can turn with you or point like the map (north up)",
-    "Discord pictures: in \ud83d\udc65 Squad, Log in with Discord puts your Discord picture on your marker and in your squad's list and HUD (TTracker never keeps the login)",
-    "One-click updates: from now on, click Update now in this popup and TTracker installs the new version and restarts by itself",
-    "Raid ends: a new raid clears the old \u2715 markers from the map (raid history keeps them)",
-    "Fixes from a full test pass: squad data from other players is checked more strictly, more server cities are named (Houston, Montreal...)",
-    "Squad quests: see which squad mates have each quest (coloured dots, their objectives on the map in their colour)",
-    "\ud83c\udfaf Best map tonight: the map with the most open objectives across your squad",
-    "Squad check: each squad mate's scav cooldown"
+    "Discord pictures: in \ud83d\udc65 Squad, Log in with Discord puts your Discord picture on your marker and in your squad's list and HUD (TTracker never keeps the login)"
   ],
-  "sha256": "8aee29902f1f7746d07aa0134c67a902258a2cb8b6d4f6f6e5d9688875c8a5fb"
+  "sha256": "9d34d01846bc59eeb956a5dcc1e5ea2be7eb9ac8eaec4ca75314c0df939d374a"
 }
