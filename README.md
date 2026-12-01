@@ -1,26 +1,35 @@
 # TTracker
 
 An Escape from Tarkov companion that runs on your own PC: interactive maps with your live position, squad positions,
-automatic quest tracking, MapGenie-style map layers, and an inventory value scanner. Nothing to install and nothing to set up.
+automatic quest tracking, map layers, an overlay for one-monitor players and an inventory value scanner. Free, with nothing to set up.
 
 TTracker only reads screenshot files and the game's own log files. It never touches the game: no injection, no memory reading.
 
-## Quick start (for friends)
-1. Unzip the folder anywhere (for example `C:\TTracker`) and double-click **Start TTracker.bat**.
-   Windows may warn that the app isn't signed: click *More info > Run anyway*. If Windows asks about network access, click *Allow*
-   (only needed for the phone view).
-2. The map opens in your browser at http://localhost:3000, and a TTracker icon appears by the clock.
-   Click **? Help** in the top bar for a quick tour.
-3. In Tarkov make sure the **Screenshot** action has a key bound (Settings > Controls). The key TTracker found is shown
-   in the top bar. Press it in a raid and your arrow jumps to where you are.
+## Install
+1. Download **[TTracker-Setup.exe](https://github.com/Paancaakes/TTracker/raw/main/TTracker-Setup.exe)** and run it.
+   Windows may say *Windows protected your PC* because TTracker isn't signed: click **More info > Run anyway**.
+   It installs for your Windows user only (no administrator rights needed) and adds TTracker to the Start menu.
+2. TTracker opens in your browser, and a TTracker icon appears by the clock. If Windows asks about network access, **Allow**
+   lets your phone open TTracker too (Cancel is fine if you don't need that). A short welcome shows the first steps.
+3. In Tarkov, set a key for the **Screenshot** action (Settings > Controls; a mouse side button works well). Press it in a
+   raid and your arrow jumps to where you are.
 
-Closing the browser tab does not stop TTracker. To stop it, right-click the tray icon and choose **Quit TTracker**.
-Starting a newer TTracker automatically replaces an older one that's still running.
+Updates: TTracker tells you when there's a new version - click **Update now**. To uninstall: Windows **Settings > Apps >
+TTracker > Uninstall** (it asks whether to keep your squad, history and settings).
+
+Closing the browser tab does not stop TTracker. Open it again from the Start menu; to stop it, right-click the tray icon and
+choose **Quit TTracker**.
+
+<details><summary>Prefer no installer?</summary>
+
+Download [TTracker.zip](https://github.com/Paancaakes/TTracker/raw/main/TTracker.zip), unzip it anywhere and double-click
+**Start TTracker.bat**. Everything works the same.
+</details>
 
 ## What it does
 - **Live position.** Tarkov writes your position and facing into every screenshot's file name. TTracker reads the name,
-  moves your arrow and switches map automatically (from the game log). Only the newest 10 screenshots are kept, so they
-  never pile up.
+  moves your arrow and switches map automatically (from the game log). Only TTracker's newest screenshots are kept, so
+  they never pile up.
 - **Floors.** *Auto floor* follows your height, or pick a floor with the on-map buttons (PageUp/PageDown).
 - **Map layers.** Extracts, transits, spawns (PMC/Scav/boss), valuable loose loot (set a minimum ₽), containers,
   locked doors with the key they need, hazards and more. Every kind has its own symbol (the sidebar list doubles as
@@ -106,9 +115,9 @@ Starting a newer TTracker automatically replaces an older one that's still runni
 
 ## Sharing it
 Easiest: **👥 Squad > 🔗 Copy invite** copies a message with the download link and your squad code - paste it to a friend.
-Or right-click the tray icon and choose **Share with a friend** (also in ⚙ settings). That makes a clean `TTracker-share.zip` on
-your Desktop from the current version. Your squad name and code, settings, quest ticks, stash history and logs are never in
-it: they live in your Windows user folder (`%APPDATA%\TTracker`), not in the app folder.
+Or right-click the tray icon and choose **Share with a friend** (also in ⚙ Settings) to copy the download link. Your squad
+name and code, settings, quest ticks, stash history and logs are never part of the download: they live in your Windows user
+folder (`%APPDATA%\TTracker`), not in the app folder.
 
 ## Privacy and safety
 - Squad positions go through a free public relay (HiveMQ, with EMQX as backup), encrypted with your squad code
