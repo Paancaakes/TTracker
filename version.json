@@ -1,24 +1,24 @@
 {
-  "version": "2026.11.30.5",
-  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.5/TTracker.zip",
+  "version": "2026.11.30.6",
+  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.6/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Starts quietly - no more console window",
+    "New queue alert: a sound when your match is found (pick one or use your own)",
+    "Seasonal and PvE characters keep their own quests",
+    "HUD: squad mates show which floor they're on",
+    "HUD extract arrow only points to always-open extracts - press O, then screenshot, once a raid",
+    "Warnings that explain how to fix it when Windows or an antivirus blocks something",
+    "Send an anonymous bug report from Settings",
+    "Lighter on your PC, quicker squad updates, and fixes",
     "HUD fixed: it now recognises raids the old check missed, so the raid timer, nearest extract and quest lines show up; the matching clock stops as soon as a match is found",
     "HUD: until your first screenshot in a raid it says so instead of showing nothing, and Co-Op extracts are no longer picked as your nearest exit",
     "Downloads now live on the GitHub Releases page (the repo stays small and fast)",
     "Tick off parts of a quest: click a quest's ! marker on the map (or tick the objective in the quest list) and the marker goes away - also from Bring, the HUD and the best-map count",
     "Map rotation rewritten from scratch (no third-party plugin): Shift+drag or the ⟲ ⟳ buttons, and two fingers on a phone to turn and zoom",
-    "TTracker now has a normal Windows installer (TTracker-Setup.exe): Start menu entry, optional desktop shortcut, and an uninstaller in Settings > Apps",
-    "A short welcome for first-time users, and Help is now grouped so it's easier to find things",
-    "Share with a friend now copies the download link; squad invites point to the installer",
-    "Map names are shown properly (Streets of Tarkov, Ground Zero...)",
-    "Double-clicking TTracker.exe now starts it quietly in the tray, like the shortcut",
-    "Screenshots taken while TTracker was closed are now shrunk to small JPEGs (about 5% of the size) before going to the Recycle Bin; if there are more than 500, the oldest are deleted",
-    "HUD: choose what it shows (squad, pings, nearest extract, quest objective, train, Goons; raid timer and scan value are off unless you turn them on)",
-    "HUD: drag it anywhere with Move it… in ⚙ Settings, and it follows the monitor Tarkov is on",
-    "HUD: squad mates' health, hydration and energy update from their gear-screen screenshots during the raid"
+    "TTracker now has a normal Windows installer (TTracker-Setup.exe): Start menu entry, optional desktop shortcut, and an uninstaller in Settings > Apps"
   ],
-  "sha256": "fbb77791caa125ce085414d4cccede6607fde7472190c1c9134c0b4603f9a602",
-  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.5/TTracker-Setup.exe",
-  "setupSha256": "65011eef3259f32ca122a61c4c31dc3434d3256ef70960c55286ce8f44d747a9"
+  "sha256": "8da7c38fd5b24058b70099df36dc4dbc8ee9ba2e6f04643ea58f063508231dbc",
+  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.6/TTracker-Setup.exe",
+  "setupSha256": "e048adb29bdab9050bbb22c4a0d3df525b42b691fe59d6e4900e367e34701ed2"
 }
