@@ -77,17 +77,27 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
   - **Squad** - each squad mate with health, hydration and energy, and an arrow (like an old racing game) with the distance.
     "✕ raid over" when one leaves your raid; in the menu, who has their Scav ready.
   - **Pings** - your squad's pings for 30 seconds, with an arrow to the spot.
-  - **Nearest extract** - for your side (PMC or Scav; the Armored Train and item hand-over extracts are left out). Where your
-    extracts depend on your spawn it's simply the closest one, so double-tap O to check it's yours.
+  - **Nearest extract** - only extracts that are always open with nothing needed (no chance, flare, key, power, payment or
+    co-op). Which extracts you get depends on where you spawned, so: **press O, then your screenshot key** once a raid.
+    TTracker reads the extract list in that screenshot and from then on only points to always-open extracts that are in it.
+    Without one it goes by where you spawned (from the game log or an early screenshot). Maps where every extract has a
+    condition (Reserve, Labs) and Scav runs say "check O" instead of pointing somewhere that might be closed.
   - **Quest objective** - the nearest objective of your active quests on this map.
   - **Train** - when the Armored Train comes and goes on Lighthouse and Reserve.
   - **Goons** - their latest reported map.
   - **Raid timer** and **scan value** - off unless you want them.
+  - **Floors** - a squad mate's floor ("2F", "3F", "BSMT") under their distance, gold when it isn't yours.
 
   Pick the corner, or click **Move it…** and drag it anywhere (for example clear of the extract list O shows in the top right),
   plus size and opacity. Arrows either turn with you (from your last screenshot) or point like the map, north up. Clicks go
   straight through it and **Ctrl+Shift+H** hides or shows it. Tarkov has to be in **borderless** or windowed mode; Windows can't
   draw over exclusive fullscreen. It only draws what TTracker already knows - it never touches the game.
+- **Characters.** Your PvP, seasonal and PvE characters each keep their own quests, ticks and keys. TTracker follows the
+  one you pick in the game (a "Seasonal" badge shows next to Quests), or pin one in ⚙ Settings. The seasonal character only
+  sees the quests it can get.
+- **Queue alert.** A sound when your queue pops (the game logs the moment a match is found), so you can tab out while
+  searching. Pick Chime, Ping or Alarm, or your own MP3/WAV, and the volume, in ⚙ Settings. It plays on the PC even with
+  TTracker's page closed; a phone with TTracker open can play it too (switch it on in that phone's ⚙ Settings).
 - **Raid history.** "Tonight" in the side panel: raids, time in raid, time waiting, maps, who you played with and what you
   sold. 📜 Raid history adds this week by map (with your active quests on each map) and every raid by day with its length,
   queue wait, server and ping. Read from the game's logs (they don't say whether you survived); kept in your user folder.
@@ -132,8 +142,13 @@ folder (`%APPDATA%\TTracker`), not in the app folder.
 - **Something looks old after an update.** Quit TTracker from the tray, start it again, and press Ctrl+F5 in the browser.
 - **Squad stays "connecting".** Check that you're online. Right-click the tray icon > **Show log file** and send the last few lines.
 - **Arrow is a bit off.** Take a screenshot, click **Fix position**, then click where you really are. 2-3 points far apart
-  also fix scale and rotation. Fixes are saved in `calibration.json`, which is shared with the folder.
-- `TTracker (debug).bat` runs it with a visible console for troubleshooting.
+  also fix scale and rotation. Fixes are saved in `%APPDATA%\TTracker\calibration.json` and survive updates.
+- **A warning in the side panel** (orange) means Windows or an antivirus is blocking something TTracker needs, or a game
+  update changed what it reads. Open **How to fix it** - it says what to do, and goes away by itself once it works.
+- **Bug report.** ⚙ Settings → *Make a bug report* makes a text file you can read first and then send to whoever helps you
+  with TTracker. Your names, squad code, squad mates, Discord, game ids, Windows user, PC name and IP addresses are taken
+  out; TTracker never sends it anywhere itself.
+- `TTracker (debug).bat` starts TTracker and shows its log as it's written.
 
 ## Settings
 Everything is detected automatically:
@@ -160,7 +175,9 @@ Everything is detected automatically:
 
 ## Credits and licenses
 Map art: tarkov.dev SVG maps (the-hideout/tarkov-dev-svg-maps, CC BY-NC-SA 4.0, non-commercial; credit the authors).
-Data: tarkov.dev. Libraries: Leaflet (BSD-2), qrcode-generator (MIT), Node.js (MIT).
+Data: tarkov.dev. Which extracts are always open, by spawn side: adapted from the Single Player Tarkov project's map data
+(sp-tarkov/server-csharp, CC BY-NC-SA 4.0), checked against the EFT Wiki and real in-raid extract lists. Libraries: Leaflet (BSD-2),
+qrcode-generator (MIT), jpeg-js (BSD-3), Node.js (MIT).
 TTracker is a fan project and is not affiliated with Battlestate Games.
 
 **License:** free for personal use; not open source. Don't republish, modify or sell it - share the official download link
