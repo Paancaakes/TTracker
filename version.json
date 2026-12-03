@@ -1,24 +1,24 @@
 {
-  "version": "2026.11.30.6",
-  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.6/TTracker.zip",
+  "version": "2026.12.2.1",
+  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.2.1/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "New Squad panel: the lobby at a glance, each player's weapon, ammo (with pen) and armor, warnings for a missing helmet, armor or meds, and their full kit with a click",
+    "Squad players' secure containers drawn like in the game - open the cases inside (can be turned off in Settings)",
+    "Where to go: maps ranked by your squad's open objectives, with who has what and the keys you need",
+    "Quest markers show whether they're on your floor, above or below you - on the map and the HUD",
+    "Every squad marker shape shows which way the player is facing, and you can use your Discord picture as your marker",
+    "Fixed squad positions sometimes not showing at the start of a raid",
+    "The raid alert now plays at the deploy countdown, right before the raid, instead of when loading starts",
+    "Screenshot the end-of-raid screen and the raid is tagged KIA or survived in your history",
+    "Tarkov time in the menu and on the HUD",
+    "Tarkov-style font (can be turned off) and clearer, reorganised Settings",
+    "Share an idea straight from Settings - anonymous, like bug reports",
     "Starts quietly - no more console window",
     "New queue alert: a sound when your match is found (pick one or use your own)",
-    "Seasonal and PvE characters keep their own quests",
-    "HUD: squad mates show which floor they're on",
-    "HUD extract arrow only points to always-open extracts - press O, then screenshot, once a raid",
-    "Warnings that explain how to fix it when Windows or an antivirus blocks something",
-    "Send an anonymous bug report from Settings",
-    "Lighter on your PC, quicker squad updates, and fixes",
-    "HUD fixed: it now recognises raids the old check missed, so the raid timer, nearest extract and quest lines show up; the matching clock stops as soon as a match is found",
-    "HUD: until your first screenshot in a raid it says so instead of showing nothing, and Co-Op extracts are no longer picked as your nearest exit",
-    "Downloads now live on the GitHub Releases page (the repo stays small and fast)",
-    "Tick off parts of a quest: click a quest's ! marker on the map (or tick the objective in the quest list) and the marker goes away - also from Bring, the HUD and the best-map count",
-    "Map rotation rewritten from scratch (no third-party plugin): Shift+drag or the ⟲ ⟳ buttons, and two fingers on a phone to turn and zoom",
-    "TTracker now has a normal Windows installer (TTracker-Setup.exe): Start menu entry, optional desktop shortcut, and an uninstaller in Settings > Apps"
+    "Seasonal and PvE characters keep their own quests"
   ],
-  "sha256": "8da7c38fd5b24058b70099df36dc4dbc8ee9ba2e6f04643ea58f063508231dbc",
-  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.11.30.6/TTracker-Setup.exe",
-  "setupSha256": "e048adb29bdab9050bbb22c4a0d3df525b42b691fe59d6e4900e367e34701ed2"
+  "sha256": "bcd9c072d49d34b14ddccf37fb0820a9f929f286163fcb5b3cddded83a1c6831",
+  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.2.1/TTracker-Setup.exe",
+  "setupSha256": "60bc3a0b04253cd54eb85fc62fb7cdb4e6477bb28ee15dc9fb7d3e5df6b4ae66"
 }
