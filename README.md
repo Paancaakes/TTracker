@@ -30,7 +30,8 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
 - **Live position.** Tarkov writes your position and facing into every screenshot's file name. TTracker reads the name,
   moves your arrow and switches map automatically (from the game log). Only TTracker's newest screenshots are kept, so
   they never pile up.
-- **Floors.** *Auto floor* follows your height, or pick a floor with the on-map buttons (PageUp/PageDown).
+- **Floors.** *Auto floor* follows your height, or pick a floor with the on-map buttons (PageUp/PageDown). In a raid, quest markers
+  show a green ring when they're on your floor, or ▲/▼ and their floor when they're above or below you (the HUD says it too).
 - **Map layers.** Extracts, transits, spawns (PMC/Scav/boss), valuable loose loot (set a minimum ₽), containers,
   locked doors with the key they need, hazards and more. Every kind has its own symbol (the sidebar list doubles as
   the legend); markers on other floors are faded.
@@ -48,16 +49,19 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
   it's there and when it has left (approximate timings from the wiki). Your arrow also jumps to your spawn by itself.
 - **Pings and pins.** ⚑ ⚠ 💰 on the map, then click: your squad sees the ping for 30 s (Alt+click = quick ping).
   Right-click the map for a personal pin with a note.
-- **Squad check.** Before a raid, the side panel shows each squadmate's level, health, hydration, energy and kit value
-  (worn gear, weapons, rig, pockets), plus their scav cooldown. Yellow: over 20 HP missing or under 80% hydration/energy; red: a blacked/badly hurt limb or under 40%.
+- **Tarkov time.** In the menu, the top bar (and the HUD, while the game is open) shows the in-game time for both raid times you can pick.
+- **Share an idea.** At the bottom of ⚙ Settings: sent anonymously and encrypted, like bug reports (a few a day at most).
+- **Squad check.** Before a raid, the Squad panel shows the map, time slot and queue estimate, and each player's level, health, ready-up and kit value,
+  their weapon with loaded ammo and pen, armor class and helmet. Yellow tag: no helmet; red: no armor or no meds. Click a player for the full kit and their
+  secure container (optional, in Settings). It folds to one line once the raid starts.
   It comes from the game log when they join or ready up (your own isn't logged). Shown on your PC only.
-- **Squad quests.** Squad mates' active quests show as coloured dots in the quest list (and their objectives on the map in
-  their colour); 🎯 Best map tonight picks the map with the most open objectives for everyone. Can be turned off in 👥 Squad.
-- **Raid ends.** An ✕ marks your last known position when a raid ends (and your squad mates' in their colour). The game
+- **Squad quests.** Squad players' active quests show as coloured dots in the quest list (and their objectives on the map in
+  their colour); 🎯 Where to go ranks the maps by everyone's open objectives, with who has what and the keys you need. Can be turned off in 👥 Squad.
+- **Raid ends.** An ✕ marks your last known position when a raid ends (and your squad players' in their colour). The game
   doesn't log deaths or extracts, so it means "ended around here".
 - **Squad markers.** Pick a colour and shape for your marker in 👥 Squad; your squad sees you that way.
 - **🎒 Bring.** The side panel lists what your active quests on the current map need you to carry in: markers, WI-FI cameras,
-  items to plant, quest items and keys (with your squad mates' needs in their colour, if they share quests). Click a line once
+  items to plant, quest items and keys (with your squad players' needs in their colour, if they share quests). Click a line once
   it's done. Keys you own are marked "✓ you have it".
 - **🔑 My keys.** Keys seen in your stash screenshots (in the menu) are remembered. In *Keys & locks*, "Only locks I have the key
   for" hides the rest, and every lock's tooltip says when you have its key. Open key tools and keycard holders before the
@@ -74,11 +78,11 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
   their HUD. Discord only gives TTracker your name and picture, and TTracker doesn't keep the login. **Remove** takes it off.
 - **HUD over the game.** Turn it on in ⚙ Settings: a small see-through block on top of the game, out of the way. Tick what it
   shows:
-  - **Squad** - each squad mate with health, hydration and energy, and an arrow (like an old racing game) with the distance.
+  - **Squad** - each squad player with health, hydration and energy, and an arrow (like an old racing game) with the distance.
     "✕ raid over" when one leaves your raid; in the menu, who has their Scav ready.
   - **Pings** - your squad's pings for 30 seconds, with an arrow to the spot.
   - **Nearest extract** - only extracts that are always open with nothing needed (no chance, flare, key, power, payment or
-    co-op). Which extracts you get depends on where you spawned, so: **press O, then your screenshot key** once a raid.
+    co-op). Which extracts you get depends on where you spawned, so: **double-tap O** (the extract list), **then press your screenshot key** once a raid.
     TTracker reads the extract list in that screenshot and from then on only points to always-open extracts that are in it.
     Without one it goes by where you spawned (from the game log or an early screenshot). Maps where every extract has a
     condition (Reserve, Labs) and Scav runs say "check O" instead of pointing somewhere that might be closed.
@@ -86,7 +90,7 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
   - **Train** - when the Armored Train comes and goes on Lighthouse and Reserve.
   - **Goons** - their latest reported map.
   - **Raid timer** and **scan value** - off unless you want them.
-  - **Floors** - a squad mate's floor ("2F", "3F", "BSMT") under their distance, gold when it isn't yours.
+  - **Floors** - a squad player's floor ("2F", "3F", "BSMT") under their distance, gold when it isn't yours.
 
   Pick the corner, or click **Move it…** and drag it anywhere (for example clear of the extract list O shows in the top right),
   plus size and opacity. Arrows either turn with you (from your last screenshot) or point like the map, north up. Clicks go
@@ -95,12 +99,13 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
 - **Characters.** Your PvP, seasonal and PvE characters each keep their own quests, ticks and keys. TTracker follows the
   one you pick in the game (a "Seasonal" badge shows next to Quests), or pin one in ⚙ Settings. The seasonal character only
   sees the quests it can get.
-- **Queue alert.** A sound when your queue pops (the game logs the moment a match is found), so you can tab out while
-  searching. Pick Chime, Ping or Alarm, or your own MP3/WAV, and the volume, in ⚙ Settings. It plays on the PC even with
+- **Raid alert.** A sound when the deploy countdown starts, about 12 seconds before the raid, so you can tab out while
+  you queue and load. Pick Chime, Ping or Alarm, or your own MP3/WAV, and the volume, in ⚙ Settings. It plays on the PC even with
   TTracker's page closed; a phone with TTracker open can play it too (switch it on in that phone's ⚙ Settings).
 - **Raid history.** "Tonight" in the side panel: raids, time in raid, time waiting, maps, who you played with and what you
   sold. 📜 Raid history adds this week by map (with your active quests on each map) and every raid by day with its length,
-  queue wait, server and ping. Read from the game's logs (they don't say whether you survived); kept in your user folder.
+  queue wait, server and ping. Read from the game's logs, kept in your user folder. The logs don't say whether you survived:
+  press your screenshot key on the end-of-raid screen and the raid gets a KIA or survived tag.
 - **Flea sales.** Today's flea sales total, the last 7 days and the latest sales, read from the game log and kept in your
   user folder (never shared).
 - **Goons.** "Goons: Customs · 25m ago" in the top bar is the latest player report (via tarkov.dev; highlighted when it's your map,
@@ -146,7 +151,7 @@ folder (`%APPDATA%\TTracker`), not in the app folder.
 - **A warning in the side panel** (orange) means Windows or an antivirus is blocking something TTracker needs, or a game
   update changed what it reads. Open **How to fix it** - it says what to do, and goes away by itself once it works.
 - **Bug report.** ⚙ Settings → *Make a bug report* makes a text file you can read first and then send to whoever helps you
-  with TTracker. Your names, squad code, squad mates, Discord, game ids, Windows user, PC name and IP addresses are taken
+  with TTracker. Your names, squad code, squad players, Discord, game ids, Windows user, PC name and IP addresses are taken
   out; TTracker never sends it anywhere itself.
 - `TTracker (debug).bat` starts TTracker and shows its log as it's written.
 
@@ -177,7 +182,7 @@ Everything is detected automatically:
 Map art: tarkov.dev SVG maps (the-hideout/tarkov-dev-svg-maps, CC BY-NC-SA 4.0, non-commercial; credit the authors).
 Data: tarkov.dev. Which extracts are always open, by spawn side: adapted from the Single Player Tarkov project's map data
 (sp-tarkov/server-csharp, CC BY-NC-SA 4.0), checked against the EFT Wiki and real in-raid extract lists. Libraries: Leaflet (BSD-2),
-qrcode-generator (MIT), jpeg-js (BSD-3), Node.js (MIT).
+qrcode-generator (MIT), jpeg-js (BSD-3), Rajdhani font (SIL OFL 1.1), Node.js (MIT).
 TTracker is a fan project and is not affiliated with Battlestate Games.
 
 **License:** free for personal use; not open source. Don't republish, modify or sell it - share the official download link

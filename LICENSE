@@ -24,7 +24,7 @@ Third-party parts keep their own licenses and are not covered by the terms above
   - extracts-always.json (which extracts are always open, per spawn side, and spawn positions) is adapted from the
     Single Player Tarkov project's map data (github.com/sp-tarkov/server-csharp, by Refringe), licensed
     CC BY-NC-SA 4.0 - and so is the adapted file;
-  - Leaflet (BSD-2-Clause), qrcode-generator (MIT), jpeg-js (BSD-3-Clause, see vendor/jpeg-js-LICENSE.txt), Node.js (MIT).
+  - Leaflet (BSD-2-Clause), qrcode-generator (MIT), jpeg-js (BSD-3-Clause, see vendor/jpeg-js-LICENSE.txt), the Rajdhani font (SIL Open Font License 1.1, see public/fonts/OFL-Rajdhani.txt), Node.js (MIT).
 
 Escape from Tarkov and all related names, images and game data are the property of Battlestate
 Games. TTracker is an unofficial fan project and is not affiliated with or endorsed by Battlestate
