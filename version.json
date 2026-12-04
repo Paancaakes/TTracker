@@ -1,8 +1,11 @@
 {
-  "version": "2026.12.2.1",
-  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.2.1/TTracker.zip",
+  "version": "2026.12.3.1",
+  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.3.1/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "New Diagnostics panel (📊 next to ⚙): your raid servers, ping, packet loss and loading times, the game's health this session, and your graphics setup - all from the game's own logs, nothing sent anywhere",
+    "The raid alert now plays the moment you spawn in, so it's never late when a raid starts without a countdown",
+    "Fixed ping sometimes missing from raid history",
     "New Squad panel: the lobby at a glance, each player's weapon, ammo (with pen) and armor, warnings for a missing helmet, armor or meds, and their full kit with a click",
     "Squad players' secure containers drawn like in the game - open the cases inside (can be turned off in Settings)",
     "Where to go: maps ranked by your squad's open objectives, with who has what and the keys you need",
@@ -13,12 +16,9 @@
     "Screenshot the end-of-raid screen and the raid is tagged KIA or survived in your history",
     "Tarkov time in the menu and on the HUD",
     "Tarkov-style font (can be turned off) and clearer, reorganised Settings",
-    "Share an idea straight from Settings - anonymous, like bug reports",
-    "Starts quietly - no more console window",
-    "New queue alert: a sound when your match is found (pick one or use your own)",
-    "Seasonal and PvE characters keep their own quests"
+    "Share an idea straight from Settings - anonymous, like bug reports"
   ],
-  "sha256": "bcd9c072d49d34b14ddccf37fb0820a9f929f286163fcb5b3cddded83a1c6831",
-  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.2.1/TTracker-Setup.exe",
-  "setupSha256": "60bc3a0b04253cd54eb85fc62fb7cdb4e6477bb28ee15dc9fb7d3e5df6b4ae66"
+  "sha256": "41f6bd21b689934399713cdc56d439d9d88042ae2610fa71053ab29e41fb1d57",
+  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.3.1/TTracker-Setup.exe",
+  "setupSha256": "e9825080af1c7b2c3c3bb6660c211e0712bdaeb5587d5c445750e2c6cde62758"
 }
