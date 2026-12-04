@@ -99,13 +99,16 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
 - **Characters.** Your PvP, seasonal and PvE characters each keep their own quests, ticks and keys. TTracker follows the
   one you pick in the game (a "Seasonal" badge shows next to Quests), or pin one in ⚙ Settings. The seasonal character only
   sees the quests it can get.
-- **Raid alert.** A sound when the deploy countdown starts, about 12 seconds before the raid, so you can tab out while
+- **Raid alert.** A sound when you spawn in, right before the raid starts (often only seconds), so you can tab out while
   you queue and load. Pick Chime, Ping or Alarm, or your own MP3/WAV, and the volume, in ⚙ Settings. It plays on the PC even with
   TTracker's page closed; a phone with TTracker open can play it too (switch it on in that phone's ⚙ Settings).
 - **Raid history.** "Tonight" in the side panel: raids, time in raid, time waiting, maps, who you played with and what you
   sold. 📜 Raid history adds this week by map (with your active quests on each map) and every raid by day with its length,
   queue wait, server and ping. Read from the game's logs, kept in your user folder. The logs don't say whether you survived:
   press your screenshot key on the end-of-raid screen and the raid gets a KIA or survived tag.
+- **Diagnostics.** 📊 next to ⚙: your last raid's server, ping, packet loss and loading stages against your usual, desync
+  corrections, recent raids, the game's health this session (files check, Tarkov server response times, errors, audio
+  dropouts) and your graphics setup. From the game's own logs; nothing is sent anywhere.
 - **Flea sales.** Today's flea sales total, the last 7 days and the latest sales, read from the game log and kept in your
   user folder (never shared).
 - **Goons.** "Goons: Customs · 25m ago" in the top bar is the latest player report (via tarkov.dev; highlighted when it's your map,
