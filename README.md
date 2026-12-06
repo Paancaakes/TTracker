@@ -30,6 +30,7 @@ Download [TTracker.zip](https://github.com/Paancaakes/TTracker/releases/latest/d
 - **Live position.** Tarkov writes your position and facing into every screenshot's file name. TTracker reads the name,
   moves your arrow and switches map automatically (from the game log). Only TTracker's newest screenshots are kept, so
   they never pile up.
+- **Every map.** Including Labs, the Labyrinth and Icebreaker (all their floors and decks).
 - **Floors.** *Auto floor* follows your height, or pick a floor with the on-map buttons (PageUp/PageDown). In a raid, quest markers
   show a green ring when they're on your floor, or ▲/▼ and their floor when they're above or below you (the HUD says it too).
 - **Map layers.** Extracts, transits, spawns (PMC/Scav/boss), valuable loose loot (set a minimum ₽), containers,
@@ -175,7 +176,8 @@ Everything is detected automatically:
 - Map detection: "scene preset path:maps/..." in `Logs\log_*\*application*.log`.
 - Quests: push-notification logs, type 10 = started, 11 = failed, 12 = completed.
 - Data: `json.tarkov.dev/{regular|pve}/{tasks,maps,items,traders}` are turned into one bundle by `data-bundle.js`.
-  If tarkov.dev is down, quests fall back to `data/tasks.snapshot.json` (refresh with `node update-quests.js`).
+  It is rebuilt every 6 hours in a separate short-lived process (`TTracker.exe --build-bundle`), skipped when the raw data
+  hasn't changed. A fresh install starts from `data/starter_*.json.gz` (made with `tools/make-starter.js`) until then.
 - Scanner (`public/scanner.js`): it finds grid cells from the separator lines, then matches each cell against tarkov.dev
   grid images. Reference features are built once per PC and kept in the browser. Stack numbers are read with glyph
   templates cut from real game screenshots. Item names are read with letter templates cut from tarkov.dev's item images
