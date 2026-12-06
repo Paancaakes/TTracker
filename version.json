@@ -1,24 +1,25 @@
 {
-  "version": "2026.12.3.1",
-  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.3.1/TTracker.zip",
+  "version": "2026.12.4.1",
+  "download": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.4.1/TTracker.zip",
   "page": "https://github.com/Paancaakes/TTracker",
   "notes": [
+    "Labs, Labyrinth and Icebreaker now have maps, so every map is covered",
+    "Floor markers now work on every floor of every map, including floors without their own drawing",
+    "The HUD now runs inside the tray icon: one less program in the background, and it appears faster",
+    "Updates are now signed: TTracker only installs updates that really come from us",
+    "Lighter and faster: less memory and disk space, and a fresh install shows quests right away, even offline",
+    "Raids now always end correctly in TTracker, even when the game stops writing its logs partway through a raid",
+    "Many smaller fixes, including reading the extract list in Scav raids and the HUD while a raid is loading",
     "New Diagnostics panel (📊 next to ⚙): your raid servers, ping, packet loss and loading times, the game's health this session, and your graphics setup - all from the game's own logs, nothing sent anywhere",
     "The raid alert now plays the moment you spawn in, so it's never late when a raid starts without a countdown",
     "Fixed ping sometimes missing from raid history",
     "New Squad panel: the lobby at a glance, each player's weapon, ammo (with pen) and armor, warnings for a missing helmet, armor or meds, and their full kit with a click",
     "Squad players' secure containers drawn like in the game - open the cases inside (can be turned off in Settings)",
     "Where to go: maps ranked by your squad's open objectives, with who has what and the keys you need",
-    "Quest markers show whether they're on your floor, above or below you - on the map and the HUD",
-    "Every squad marker shape shows which way the player is facing, and you can use your Discord picture as your marker",
-    "Fixed squad positions sometimes not showing at the start of a raid",
-    "The raid alert now plays at the deploy countdown, right before the raid, instead of when loading starts",
-    "Screenshot the end-of-raid screen and the raid is tagged KIA or survived in your history",
-    "Tarkov time in the menu and on the HUD",
-    "Tarkov-style font (can be turned off) and clearer, reorganised Settings",
-    "Share an idea straight from Settings - anonymous, like bug reports"
+    "Quest markers show whether they're on your floor, above or below you - on the map and the HUD"
   ],
-  "sha256": "41f6bd21b689934399713cdc56d439d9d88042ae2610fa71053ab29e41fb1d57",
-  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.3.1/TTracker-Setup.exe",
-  "setupSha256": "e9825080af1c7b2c3c3bb6660c211e0712bdaeb5587d5c445750e2c6cde62758"
+  "sha256": "c985bf8042533bafc3c6cdb979b2ec348f91588725a767e9fcecfc4748c7eee5",
+  "setup": "https://github.com/Paancaakes/TTracker/releases/download/v2026.12.4.1/TTracker-Setup.exe",
+  "setupSha256": "8f5d4929f127b4ec9dc97a7319f8d7d4b2990d60b616fa223438c543662fa25e",
+  "sig": "N8aVm0tTORTKhXEKe8UROeEpjbdlPPzPFz1eJDdYWD1+o3m/MePIYEAZmx5EsiaVvSajkBwO0cwqz+8PadzyCQ=="
 }
